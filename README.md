@@ -1,7 +1,6 @@
-Ubuntu 初始化的使用說明
+Ubuntu 常用的腳本
 ===
 
-這個project用來存放腳本
 
 # 1_system_Init.sh
 
