@@ -148,6 +148,11 @@ apt-get install -y -qq docker-ce docker-ce-cli containerd.io docker-buildx-plugi
 # 加入 Docker 群組
 usermod -aG docker "$NEW_USER"
 
+
+# --- 7. 安裝lnav工具---
+apt-get install lnav -y
+
+
 # --- 結束 ---
 echo -e "${CYAN}=============================================${NC}"
 echo -e "${GREEN}  DEPLOYMENT SUCCESSFUL!  ${NC}"
@@ -157,3 +162,4 @@ echo -e "Port: ${GREEN}$SSH_PORT${NC}"
 echo -e "Docker: $(docker --version)"
 echo -e "Compose: $(docker compose version)"
 echo -e "${CYAN}=============================================${NC}"
+
